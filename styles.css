@@ -1,0 +1,87 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* LOGIN */
+.login-body {
+  background: #f5f5f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+}
+
+.login-container button {
+  width: 95%;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+}
+
+/* DASHBOARD */
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.container {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.card {
+  padding: 15px;
+  color: white;
+  border-radius: 8px;
+  width: 150px;
+}
+
+.blue { background: #3498db; }
+.red { background: #e74c3c; }
+.green { background: #27ae60; }
+.dark { background: #34495e; }
+
+input, select {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  background: #eee;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+}

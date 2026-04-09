@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AntCoins</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login" class="login-body">
+  <div class="login-container">
+    <h1>🐜 AntCoins</h1>
+    <h2>Bienvenido a AntCoins</h2>
+
+    <input type="email" id="correo" placeholder="juan@example.com">
+    <input type="password" placeholder="********">
+
+    <button onclick="login()">Iniciar Sesión</button>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+
+  <header>
+    <h1>🐜 AntCoins</h1>
+    <span id="usuario"></span>
+  </header>
+
+  <div class="container">
+    <h2>Bienvenido, <span id="nombreUsuario"></span></h2>
+    <h2 id="saldoPrincipal">$0</h2>
+
+    <div class="cards">
+      <div class="card blue">Ingresos <br> $1,200,000</div>
+      <div class="card red">Gastos <br> <span id="totalGastos">$0</span></div>
+      <div class="card green">Saldo <br> <span id="saldo">$0</span></div>
+      <div class="card dark">Ahorros <br> $200,000</div>
+    </div>
+
+    <h3>Agregar Gasto</h3>
+
+    <input type="text" id="nombre" placeholder="Nombre del gasto">
+    <input type="number" id="monto" placeholder="Monto">
+
+    <select id="categoria">
+      <option>Comida</option>
+      <option>Transporte</option>
+      <option>Ocio</option>
+      <option>Salud</option>
+    </select>
+
+    <button onclick="agregarGasto()">Agregar</button>
+
+    <ul id="lista"></ul>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
